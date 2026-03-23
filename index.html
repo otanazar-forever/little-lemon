@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Little Lemon - Chicago's finest Mediterranean restaurant. Book your table online for an unforgettable dining experience.">
+    <title>Little Lemon | Premium Mediterranean Dining</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="loader">
+            <div class="lemon"></div>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor"></div>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <div class="logo-icon">
+                    <i class="fas fa-lemon"></i>
+                </div>
+                <span class="logo-text">Little <span class="logo-highlight">Lemon</span></span>
+            </div>
+            
+            <div class="nav-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#menu" class="nav-link">Menu</a>
+                <a href="#booking" class="nav-link">Reservations</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            
+            <div class="nav-actions">
+                <button class="nav-btn book-btn" onclick="scrollToBooking()">
+                    <i class="fas fa-calendar-alt"></i>
+                    <span>Book Now</span>
+                </button>
+                <div class="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-star"></i>
+                    <span>Est. 2024</span>
+                </div>
+                <h1 class="hero-title">
+                    Little <span class="hero-highlight">Lemon</span>
+                </h1>
+                <p class="hero-subtitle">Mediterranean Cuisine</p>
+                <p class="hero-description">
+                    Experience the authentic flavors of the Mediterranean in the heart of Chicago. 
+                    Every dish tells a story of tradition, passion, and culinary excellence.
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn-primary" onclick="scrollToBooking()">
+                        Reserve a Table
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                    <button class="btn-secondary" onclick="scrollToMenu()">
+                        View Menu
+                        <i class="fas fa-utensils"></i>
+                    </button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <div class="stat-number">500+</div>
+                        <div class="stat-label">Happy Guests</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">50+</div>
+                        <div class="stat-label">Dishes</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">15+</div>
+                        <div class="stat-label">Years Exp</div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Restaurant interior">
+                </div>
+                <div class="floating-card">
+                    <i class="fas fa-clock"></i>
+                    <div>
+                        <h4>Opening Hours</h4>
+                        <p>Daily: 5:00 PM - 11:00 PM</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about" id="about">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-image">
+                        <div class="image-stack">
+                            <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Chef cooking" class="img-1">
+                            <img src="https://images.unsplash.com/photo-1544148103-0773bf10d330?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Restaurant atmosphere" class="img-2">
+                        </div>
+                    </div>
+                    <div class="about-content">
+                        <div class="section-badge">Our Story</div>
+                        <h2 class="section-title">Where Tradition Meets <span class="gradient-text">Innovation</span></h2>
+                        <p class="section-description">
+                            At Little Lemon, we believe that great food brings people together. Our chefs combine 
+                            traditional Mediterranean recipes with modern culinary techniques to create unforgettable 
+                            dining experiences.
+                        </p>
+                        <div class="features">
+                            <div class="feature">
+                                <i class="fas fa-leaf"></i>
+                                <h4>Fresh Ingredients</h4>
+                                <p>Locally sourced, seasonal produce</p>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-chef-hat"></i>
+                                <h4>Expert Chefs</h4>
+                                <p>Master chefs with years of experience</p>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-wine-glass-alt"></i>
+                                <h4>Premium Wines</h4>
+                                <p>Curated selection of fine wines</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Preview Section -->
+        <section class="menu-preview" id="menu">
+            <div class="container">
+                <div class="section-badge center">Signature Dishes</div>
+                <h2 class="section-title center">Our <span class="gradient-text">Menu</span></h2>
+                <div class="menu-grid">
+                    <div class="menu-card">
+                        <div class="menu-card-image">
+                            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Grilled Salmon">
+                            <div class="menu-card-overlay">
+                                <span>$24</span>
+                            </div>
+                        </div>
+                        <div class="menu-card-content">
+                            <h3>Grilled Salmon</h3>
+                            <p>With lemon butter sauce and roasted vegetables</p>
+                        </div>
+                    </div>
+                    <div class="menu-card">
+                        <div class="menu-card-image">
+                            <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Mediterranean Pasta">
+                            <div class="menu-card-overlay">
+                                <span>$18</span>
+                            </div>
+                        </div>
+                        <div class="menu-card-content">
+                            <h3>Mediterranean Pasta</h3>
+                            <p>Fresh tomatoes, olives, and feta cheese</p>
+                        </div>
+                    </div>
+                    <div class="menu-card">
+                        <div class="menu-card-image">
+                            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Lamb Chops">
+                            <div class="menu-card-overlay">
+                                <span>$32</span>
+                            </div>
+                        </div>
+                        <div class="menu-card-content">
+                            <h3>Lamb Chops</h3>
+                            <p>Grilled to perfection with rosemary and garlic</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking Section -->
+        <section class="booking" id="booking">
+            <div class="container">
+                <div class="booking-wrapper">
+                    <div class="booking-info-card">
+                        <div class="section-badge">Reserve Now</div>
+                        <h2 class="section-title">Book Your <span class="gradient-text">Table</span></h2>
+                        <p class="section-description">
+                            Experience the finest Mediterranean dining. Reserve your table now and let us create 
+                            a memorable culinary journey for you.
+                        </p>
+                        <div class="info-items">
+                            <div class="info-item">
+                                <i class="fas fa-phone-alt"></i>
+                                <div>
+                                    <h4>Call Us</h4>
+                                    <p>+1 (555) 123-4567</p>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-envelope"></i>
+                                <div>
+                                    <h4>Email</h4>
+                                    <p>reservations@littlelemon.com</p>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div>
+                                    <h4>Location</h4>
+                                    <p>123 Lemon Street, Chicago, IL</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="info-note">
+                            <i class="fas fa-info-circle"></i>
+                            <p>We require 24-hour cancellation notice. For parties larger than 6, please call us directly.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="booking-form-card">
+                        <form id="bookingForm" class="booking-form" novalidate>
+                            <div class="form-group">
+                                <label for="fullName">
+                                    <i class="fas fa-user"></i>
+                                    Full Name
+                                </label>
+                                <input type="text" id="fullName" name="fullName" placeholder="John Doe" required>
+                                <div class="error-message" id="nameError"></div>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="email">
+                                        <i class="fas fa-envelope"></i>
+                                        Email Address
+                                    </label>
+                                    <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                                    <div class="error-message" id="emailError"></div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="phone">
+                                        <i class="fas fa-phone"></i>
+                                        Phone Number
+                                    </label>
+                                    <input type="tel" id="phone" name="phone" placeholder="+1 (555) 123-4567" required>
+                                    <div class="error-message" id="phoneError"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="date">
+                                        <i class="fas fa-calendar"></i>
+                                        Date
+                                    </label>
+                                    <input type="date" id="date" name="date" required>
+                                    <div class="error-message" id="dateError"></div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="time">
+                                        <i class="fas fa-clock"></i>
+                                        Time
+                                    </label>
+                                    <select id="time" name="time" required>
+                                        <option value="">Select time</option>
+                                        <option value="17:00">5:00 PM</option>
+                                        <option value="18:00">6:00 PM</option>
+                                        <option value="19:00">7:00 PM</option>
+                                        <option value="20:00">8:00 PM</option>
+                                        <option value="21:00">9:00 PM</option>
+                                    </select>
+                                    <div class="error-message" id="timeError"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="guests">
+                                        <i class="fas fa-users"></i>
+                                        Number of Guests
+                                    </label>
+                                    <input type="number" id="guests" name="guests" min="1" max="20" placeholder="2" required>
+                                    <div class="error-message" id="guestsError"></div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="occasion">
+                                        <i class="fas fa-glass-cheers"></i>
+                                        Special Occasion
+                                    </label>
+                                    <select id="occasion" name="occasion">
+                                        <option value="">Select occasion</option>
+                                        <option value="birthday">Birthday</option>
+                                        <option value="anniversary">Anniversary</option>
+                                        <option value="business">Business Dinner</option>
+                                        <option value="romantic">Romantic Dinner</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="specialRequests">
+                                    <i class="fas fa-comment"></i>
+                                    Special Requests
+                                </label>
+                                <textarea id="specialRequests" name="specialRequests" rows="3" placeholder="Dietary restrictions, seating preferences, etc..."></textarea>
+                            </div>
+                            
+                            <button type="submit" class="submit-btn">
+                                <span>Reserve Table</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials">
+            <div class="container">
+                <div class="section-badge center">Testimonials</div>
+                <h2 class="section-title center">What Our <span class="gradient-text">Guests Say</span></h2>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"Absolutely amazing experience! The food was incredible and the service was impeccable. Will definitely come back!"</p>
+                        <div class="testimonial-author">
+                            <img src="https://randomuser.me/api/portraits/women/1.jpg" alt="Sarah Johnson">
+                            <div>
+                                <h4>Sarah Johnson</h4>
+                                <p>Food Critic</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"Best Mediterranean restaurant in Chicago! The lamb chops are to die for. Highly recommend for special occasions."</p>
+                        <div class="testimonial-author">
+                            <img src="https://randomuser.me/api/portraits/men/2.jpg" alt="Michael Chen">
+                            <div>
+                                <h4>Michael Chen</h4>
+                                <p>Regular Customer</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"The atmosphere is perfect for a romantic dinner. The staff went above and beyond to make our anniversary special."</p>
+                        <div class="testimonial-author">
+                            <img src="https://randomuser.me/api/portraits/women/3.jpg" alt="Emily Rodriguez">
+                            <div>
+                                <h4>Emily Rodriguez</h4>
+                                <p>Anniversary Celebration</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <i class="fas fa-lemon"></i>
+                        <span>Little Lemon</span>
+                    </div>
+                    <p>Experience the authentic taste of the Mediterranean in the heart of Chicago. Where every meal is a celebration.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-tripadvisor"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#booking">Reservations</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Opening Hours</h4>
+                    <ul class="hours">
+                        <li>Monday - Friday: <span>5:00 PM - 11:00 PM</span></li>
+                        <li>Saturday - Sunday: <span>4:00 PM - 12:00 AM</span></li>
+                        <li>Happy Hour: <span>5:00 PM - 7:00 PM Daily</span></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe for exclusive offers and events</p>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <input type="email" placeholder="Your email address">
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Little Lemon. All rights reserved. Crafted with <i class="fas fa-heart"></i> for food lovers.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Confirmation Modal -->
+    <div id="confirmationModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <h2>Reservation Confirmed!</h2>
+            <p>Dear <span id="confirmName"></span>,</p>
+            <p>Your table has been successfully reserved. We look forward to welcoming you!</p>
+            <div class="booking-details">
+                <div class="detail-item">
+                    <i class="fas fa-calendar"></i>
+                    <span id="confirmDate"></span>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-clock"></i>
+                    <span id="confirmTime"></span>
+                </div>
+                <div class="detail-item">
+                    <i class="fas fa-users"></i>
+                    <span id="confirmGuests"></span> guests
+                </div>
+            </div>
+            <button class="modal-btn" onclick="closeModal()">Great!</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
